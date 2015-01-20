@@ -30,7 +30,7 @@ We propose this new version to make sure potential participants understand the c
 ```
 Given raw TV broadcasts, each shot must be automatically tagged with the name(s) of people who can be both seen as well as heard in the shot. The list of people is not known a priori and their names must be discovered in an unsupervised way from provided text overlay or speech transcripts. The task will be evaluated on a new French corpus (provided by INA) and the AGORA Catalan corpus, using standard information retrieval metrics based on a posteriori collaborative annotation of the corpus
 ```
-Johann, can you edit this directly in the titanpad?
+We have already edit the task blurb in the titanpad?
 
 > I edited your description a bit to make is more understandable for the average survey participant (the participants have a wide variety of backgrounds.) Please check my reformulations.
 
