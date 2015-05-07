@@ -91,7 +91,7 @@
 {
    "_id": _ID_LAYER_LABEL_GROUNDTRUTH,
    "name": "Label groundtruth",
-   "data_type": "mediaeval.persondiscovery.label",
+   "data_type": "mediaeval.persondiscovery.label.list",
    "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
        "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
@@ -108,10 +108,13 @@
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
-   {
-       "personName": "nicolas_sarkozy",
-       "type": "face|speakingface"
-   },
+   [
+       {
+           "personName": "nicolas_sarkozy",
+           "type": "face|speakingface"
+       },
+       { ... }
+   ]
 }
 ```
 
