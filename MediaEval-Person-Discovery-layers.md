@@ -13,6 +13,7 @@
 
 ```json
 {
+   "_id": _ID_SHOT,
    "id_medium": _ID_MEDIUM,
    "fragment": 
    {
