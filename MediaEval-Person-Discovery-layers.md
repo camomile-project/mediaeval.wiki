@@ -113,7 +113,8 @@
    "data_type": "mediaeval.persondiscovery.evidence",
    "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
-       "submission": "primary|contrastive"
+      "id_label": _ID_LAYER_LABEL_HYPOTHESIS,
+      "submission": "primary|contrastive"
    }
 }
 ```
@@ -138,4 +139,28 @@
 
 #### Layer
 
+```json
+{
+   "_id": _ID_LAYER_LABEL_HYPOTHESIS,
+   "name": "Label hypothesis",
+   "data_type": "mediaeval.persondiscovery.label",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "description": {
+       "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+   }
+}
+```
+
 #### Annotation
+
+```json
+{
+   "_id": _ID_LABEL_HYPOTHESIS,
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   {
+       "personName": "nycola_sarkozi"
+   },
+}
+```
