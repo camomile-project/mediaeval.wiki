@@ -68,7 +68,14 @@
    {
        "personName": "nicolas_sarkozy",
        "source": "audio|image|both",
-       "showTime": 355.200
+       "showTime": 355.200,
+       "boundingBox":
+       {
+            "x": 0.1,
+            "y": 0.2,
+            "height": 0.4,
+            "width": 0.3
+       }
    },
 }
 ```
