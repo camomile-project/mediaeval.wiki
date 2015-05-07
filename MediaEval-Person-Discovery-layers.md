@@ -42,7 +42,7 @@
    "data_type": "mediaeval.persondiscovery.evidence",
    "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
-       "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
+       "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.eviref",
    }
 }
 ```
@@ -60,7 +60,31 @@
 }
 ```
 
-## Groundtruth label
+## Label groundtruth
+
+```json
+{
+   "name": "Label groundtruth",
+   "data_type": "mediaeval.persondiscovery.label",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "description": {
+       "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
+   }
+}
+```
+
+```json
+{
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   {
+       "personName": "nicolas_sarkozy",
+       "type": "face|speakingface"
+   },
+}
+```
+
 
 ## Hypothesized evidence
 
