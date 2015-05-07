@@ -19,6 +19,7 @@
 ```json
 {
    "_id": _ID_SHOT,
+   "id_layer": _ID_LAYER_SHOT,
    "id_medium": _ID_MEDIUM,
    "fragment": 
    {
@@ -60,6 +61,7 @@
 ```json
 {
    "_id": _ID_EVIDENCE_GROUNDTRUTH,
+   "id_layer": _ID_LAYER_EVIDENCE_GROUNDTRUTH,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
@@ -92,6 +94,7 @@
 ```json
 {
    "_id": _ID_LABEL_GROUNDTRUTH,
+   "id_layer": _ID_LAYER_LABEL_GROUNDTRUTH,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
@@ -125,6 +128,7 @@
 ```json
 {
    "_id": _ID_EVIDENCE_HYPOTHESIS,
+   "id_layer": _ID_LAYER_EVIDENCE_HYPOTHESIS,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
@@ -156,6 +160,7 @@
 ```json
 {
    "_id": _ID_LABEL_HYPOTHESIS,
+   "id_layer": _ID_LAYER_LABEL_HYPOTHESIS,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
