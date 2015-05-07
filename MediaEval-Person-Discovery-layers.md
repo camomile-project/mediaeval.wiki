@@ -160,6 +160,7 @@
    "data_type": "empty",
    "fragment_type": "empty",
    "description": {
+       "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
        "mapping": {
            "personName1": "correctedPersonName1",
            "personName2": "correctedPersonName2"
