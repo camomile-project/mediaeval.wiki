@@ -1,4 +1,4 @@
-## Shot layer
+## Shot
 
 ```json
 {
@@ -34,10 +34,10 @@
 ```
 
 
-## Groundtruth evidence layer
+## Groundtruth evidence
 
-## Groundtruth label layer
+## Groundtruth label
 
-## Hypothesis evidence layer
+## Hypothesized evidence
 
-## Hypothesis label layer
+## Hypothesized label
