@@ -13,7 +13,7 @@
 
 ```json
 {
-   "id_medium": "...",
+   "id_medium": _ID_MEDIUM,
    "fragment": 
    {
        "videoID": "BFMTV_BFMStory_2012-09-17_175500",
@@ -33,8 +33,31 @@
 }
 ```
 
+## Evidence groundtruth
 
-## Groundtruth evidence
+```json
+{
+   "name": "Evidence groundtruth",
+   "data_type": "mediaeval.persondiscovery.evidence",
+   "fragment_type": "mediaeval.persondiscovery.shot_id",
+   "description": {
+       "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
+   }
+}
+```
+
+```json
+{
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   {
+       "personName": "nicolas_sarkozy",
+       "source": "audio|image|both",
+       "showTime": 355.200
+   },
+}
+```
 
 ## Groundtruth label
 
