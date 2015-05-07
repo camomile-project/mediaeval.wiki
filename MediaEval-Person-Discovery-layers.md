@@ -40,7 +40,7 @@
 }
 ```
 
-## Final Evidence groundtruth
+## Evidence groundtruth
 
 #### Layer
 
@@ -83,7 +83,7 @@
 }
 ```
 
-## Final label groundtruth
+## Aggregated label groundtruth
 
 #### Layer
 
@@ -117,6 +117,43 @@
    ]
 }
 ```
+
+## Complete set of label groundtruth
+
+#### Layer
+
+```json
+{
+   "_id": _ID_LAYER_LABEL_GROUNDTRUTH,
+   "name": "Label groundtruth",
+   "data_type": "mediaeval.persondiscovery.label.list",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "description": {
+       "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
+   }
+}
+```
+
+#### Annotation
+
+```json
+{
+   "_id": _ID_LABEL_GROUNDTRUTH,
+   "id_layer": _ID_LAYER_LABEL_GROUNDTRUTH,
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   [
+       {
+           "personName": "nicolas_sarkozy",
+           "type": "face|speakingface"
+       },
+       { ... }
+   ]
+}
+```
+
+NB: one fragment may (will) be annotated more than once (by different annotators)
 
 ## Hypothesized evidence
 
