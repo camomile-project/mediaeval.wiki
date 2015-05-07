@@ -127,7 +127,8 @@
    "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
       "id_label": _ID_LAYER_LABEL_HYPOTHESIS,
-      "submission": "primary|contrastive"
+      "submission": "primary|contrastive",
+      "status": "workInProgress|complete"
    }
 }
 ```
@@ -181,6 +182,8 @@
    "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
        "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+       "submission": "primary|contrastive",
+       "status": "workInProgress|complete"
    }
 }
 ```
