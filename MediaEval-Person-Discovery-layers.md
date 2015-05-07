@@ -106,7 +106,33 @@
 
 #### Layer
 
+```json
+{
+   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+   "name": "Evidence hypothesis",
+   "data_type": "mediaeval.persondiscovery.evidence",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "description": {
+       "submission": "primary|contrastive"
+   }
+}
+```
+
+
 #### Annotation
+
+```json
+{
+   "_id": _ID_EVIDENCE_HYPOTHESIS,
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   {
+       "personName": "nycola_sarkozi",
+       "source": "audio|image|both",
+   },
+}
+```
 
 ## Hypothesized label
 
