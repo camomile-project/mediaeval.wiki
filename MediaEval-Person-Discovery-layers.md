@@ -2,6 +2,7 @@
 
 ```json
 {
+   "_id": _ID_LAYER_SHOT,
    "name": "Submission shot",
    "data_type": "mediaeval.persondiscovery.shot",
    "fragment_type": "empty",
@@ -38,6 +39,7 @@
 
 ```json
 {
+   "_id": _ID_LAYER_EVIDENCE_GROUNDTRUTH,
    "name": "Evidence groundtruth",
    "data_type": "mediaeval.persondiscovery.evidence",
    "fragment_type": "mediaeval.persondiscovery._id_shot",
@@ -49,6 +51,7 @@
 
 ```json
 {
+   "_id": _ID_EVIDENCE_GROUNDTRUTH,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
@@ -64,6 +67,7 @@
 
 ```json
 {
+   "_id": _ID_LAYER_LABEL_GROUNDTRUTH,
    "name": "Label groundtruth",
    "data_type": "mediaeval.persondiscovery.label",
    "fragment_type": "mediaeval.persondiscovery._id_shot",
@@ -75,6 +79,7 @@
 
 ```json
 {
+   "_id": _ID_LABEL_GROUNDTRUTH,
    "id_medium": _ID_MEDIUM,
    "fragment": _ID_SHOT,
    "data" :
@@ -84,7 +89,6 @@
    },
 }
 ```
-
 
 ## Hypothesized evidence
 
