@@ -40,7 +40,7 @@
 }
 ```
 
-## Evidence groundtruth
+## Final Evidence groundtruth
 
 #### Layer
 
@@ -73,7 +73,7 @@
 }
 ```
 
-## Label groundtruth
+## Final label groundtruth
 
 #### Layer
 
