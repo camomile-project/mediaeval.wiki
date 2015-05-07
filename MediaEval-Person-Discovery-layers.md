@@ -149,6 +149,39 @@
 }
 ```
 
+## Corrected hypothesized evidence
+
+#### Layer
+
+```json
+{
+   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS_CORRECTED,
+   "name": "Corrected Evidence hypothesis",
+   "data_type": "mediaeval.persondiscovery.evidence",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "description": {
+      "id_layer": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+   }
+}
+```
+
+
+#### Annotation
+
+```json
+{
+   "_id": _ID_EVIDENCE_HYPOTHESIS_CORRECTED,
+   "id_layer": _ID_LAYER_EVIDENCE_HYPOTHESIS_CORRECTED,
+   "id_medium": _ID_MEDIUM,
+   "fragment": _ID_SHOT,
+   "data" :
+   {
+       "correctedPersonName": "nicolas_sarkozy",
+   },
+}
+```
+
+
 ## Hypothesized label
 
 #### Layer
