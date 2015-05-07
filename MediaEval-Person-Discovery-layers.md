@@ -4,7 +4,7 @@
 {
    "name": "Submission shot",
    "data_type": "mediaeval.persondiscovery.shot",
-   "fragment_type": "mediaeval.persondiscovery.shot",
+   "fragment_type": "empty",
    "description": {
        "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/submission_shot/test2.shot",
    }
@@ -40,7 +40,7 @@
 {
    "name": "Evidence groundtruth",
    "data_type": "mediaeval.persondiscovery.evidence",
-   "fragment_type": "mediaeval.persondiscovery.shot_id",
+   "fragment_type": "mediaeval.persondiscovery._id_shot",
    "description": {
        "source": "https://raw.githubusercontent.com/MediaevalPersonDiscoveryTask/metadata/d09bdb5a4d8756d8491361371e6e4a0027ebb2c1/dev/groundtruth/test2.ref",
    }
