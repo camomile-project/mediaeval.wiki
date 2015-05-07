@@ -1,5 +1,7 @@
 ## Shot
 
+#### Layer
+
 ```json
 {
    "_id": _ID_LAYER_SHOT,
@@ -11,6 +13,8 @@
    }
 }
 ```
+
+#### Annotation
 
 ```json
 {
@@ -37,6 +41,8 @@
 
 ## Evidence groundtruth
 
+#### Layer
+
 ```json
 {
    "_id": _ID_LAYER_EVIDENCE_GROUNDTRUTH,
@@ -48,6 +54,8 @@
    }
 }
 ```
+
+#### Annotation
 
 ```json
 {
@@ -65,6 +73,8 @@
 
 ## Label groundtruth
 
+#### Layer
+
 ```json
 {
    "_id": _ID_LAYER_LABEL_GROUNDTRUTH,
@@ -76,6 +86,8 @@
    }
 }
 ```
+
+#### Annotation
 
 ```json
 {
@@ -92,4 +104,12 @@
 
 ## Hypothesized evidence
 
+#### Layer
+
+#### Annotation
+
 ## Hypothesized label
+
+#### Layer
+
+#### Annotation
