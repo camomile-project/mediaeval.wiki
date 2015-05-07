@@ -149,38 +149,24 @@
 }
 ```
 
-## Corrected hypothesized evidence
+## Hypothesized evidence mapping
 
 #### Layer
 
 ```json
 {
-   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS_CORRECTED,
-   "name": "Corrected Evidence hypothesis",
-   "data_type": "mediaeval.persondiscovery.evidence",
-   "fragment_type": "mediaeval.persondiscovery._id_shot",
+   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING,
+   "name": "Evidence hypothesis mapping",
+   "data_type": "empty",
+   "fragment_type": "empty",
    "description": {
-      "id_layer": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+       "mapping": {
+           "personName1": "correctedPersonName1",
+           "personName2": "correctedPersonName2"
+       }
    }
 }
 ```
-
-
-#### Annotation
-
-```json
-{
-   "_id": _ID_EVIDENCE_HYPOTHESIS_CORRECTED,
-   "id_layer": _ID_LAYER_EVIDENCE_HYPOTHESIS_CORRECTED,
-   "id_medium": _ID_MEDIUM,
-   "fragment": _ID_SHOT,
-   "data" :
-   {
-       "correctedPersonName": "nicolas_sarkozy",
-   },
-}
-```
-
 
 ## Hypothesized label
 
