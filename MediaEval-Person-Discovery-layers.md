@@ -238,7 +238,8 @@ NB: one fragment may (will) be annotated more than once (by different annotators
    "fragment": _ID_SHOT,
    "data" :
    {
-       "personName": "nycola_sarkozi"
+       "personName": "nycola_sarkozi",
+       "confidence": 1.23
    },
 }
 ```
