@@ -40,7 +40,9 @@
 }
 ```
 
-## Hypothesized evidence
+## Hypothesized 
+
+### Evidence
 
 #### Layer
 
@@ -75,6 +77,9 @@
 }
 ```
 
+
+
+
 ## Hypothesized evidence mapping
 
 #### Layer
@@ -95,7 +100,7 @@
 }
 ```
 
-## Hypothesized label
+### label
 
 #### Layer
 
