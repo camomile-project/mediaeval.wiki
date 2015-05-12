@@ -152,10 +152,12 @@
    "_id": _ID_EVIDENCE_GROUNDTRUTH,
    "id_layer": _ID_LAYER_EVIDENCE_GROUNDTRUTH,
    "id_medium": _ID_MEDIUM,
-   "fragment": _ID_SHOT,
+   "fragment": _ID_EVIDENCE_HYPOTHESIS,
    "data" :
    {
-       "personName": "nicolas_sarkozy",
+       "isEvidence": "true|false"
+       "personName": "nicolas_sarkozi",
+       "correctedPersonName": "nicolas_sarkozy",
        "source": "audio|image|both",
        "display": 
        {
