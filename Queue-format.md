@@ -17,7 +17,7 @@
            },
            "data":
            {
-               "personName": "nicolas_sarkozi",
+               "person_name": "nicolas_sarkozi",
                "source": "audio|image"
            },
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS
@@ -37,14 +37,14 @@
    [
        {
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS,
-           "isEvidence": "true|false",
-           "personName": "nicolas_sarkozi",
-           "correctedPersonName": "nicolas_sarkozy",
+           "is_evidence": "true|false",
+           "person_name": "nicolas_sarkozi",
+           "corrected_person_name": "nicolas_sarkozy",
            "source": "audio|image|both",
            "display": 
            {
                "time": 355.200,
-               "boundingBox":
+               "bounding_box":
                {
                    "x": 0.1,
                    "y": 0.2,
