@@ -80,25 +80,6 @@
 
 
 
-## Hypothesized evidence mapping
-
-#### Layer
-
-```json
-{
-   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING,
-   "name": "Evidence hypothesis mapping",
-   "data_type": "empty",
-   "fragment_type": "empty",
-   "description": {
-       "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
-       "mapping": {
-           "personName1": "correctedPersonName1",
-           "personName2": "correctedPersonName2"
-       }
-   }
-}
-```
 
 ### label
 
@@ -131,6 +112,27 @@
        "personName": "nycola_sarkozi",
        "confidence": 1.23
    },
+}
+```
+
+
+## Hypothesized evidence mapping
+
+#### Layer
+
+```json
+{
+   "_id": _ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING,
+   "name": "Evidence hypothesis mapping",
+   "data_type": "empty",
+   "fragment_type": "empty",
+   "description": {
+       "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
+       "mapping": {
+           "personName1": "correctedPersonName1",
+           "personName2": "correctedPersonName2"
+       }
+   }
 }
 ```
 
