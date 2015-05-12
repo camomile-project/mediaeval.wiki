@@ -17,7 +17,7 @@
            },
            "data":
            {
-               "personName": "nicolas_sakozi",
+               "personName": "nicolas_sarkozi",
                "source": "audio|image"
            },
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS
@@ -63,5 +63,60 @@
 
 ### InComingQueue
 
+```json
+{
+  "_id": _ID_LAYER_INCOMINGQUEUE_LABEL,
+  "name": "inLabel",
+  "list": 
+   [
+       {
+           "fragment":
+           {
+               "medium_id": _ID_MEDIUM,
+               "start": "234.12",
+               "end": "237.97",
+               "_id_shot": _ID_SHOT
+           },
+           "data":
+           [
+               {
+                   "personName": "nicolas_sarkozy",
+                   "Image": rawImage   
+               },
+               {
+                   "personName": "francois_holande",
+                   "Image": rawImage   
+               },
+               ....
+           ]
+       },
+       ...
+   ]
+}
+```
 
 ### OutComingQueue
+
+```json
+{
+  "_id": _ID_LAYER_OUTCOMINGQUEUE_LABEL,
+  "name": "outLabel",
+  "list": 
+   [
+       {
+           "fragment":
+           {
+               "medium_id": _ID_MEDIUM,
+               "_id_shot": _ID_SHOT
+           },
+           "data":
+           [
+                "nicolas_sarkozy": "face|speakingFace",
+                "francois_holande": "face|speakingFace",
+                ....
+           ]
+       },
+       ...
+   ]
+}
+```
