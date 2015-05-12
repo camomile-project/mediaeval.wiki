@@ -11,7 +11,7 @@
        {
            "fragment":
            {
-               "medium_id": _ID_MEDIUM,
+               "id_medium": _ID_MEDIUM,
                "start": "234.12",
                "end": "237.97"
            },
@@ -72,20 +72,20 @@
        {
            "fragment":
            {
-               "medium_id": _ID_MEDIUM,
+               "id_medium": _ID_MEDIUM,
                "start": "234.12",
                "end": "237.97",
-               "_id_shot": _ID_SHOT
+               "id_shot": _ID_SHOT
            },
            "data":
            [
                {
-                   "personName": "nicolas_sarkozy",
-                   "Image": rawImage   
+                   "person_name": "nicolas_sarkozy",
+                   "image": rawImage   
                },
                {
-                   "personName": "francois_holande",
-                   "Image": rawImage   
+                   "person_name": "francois_holande",
+                   "image": rawImage   
                },
                ...
            ]
@@ -107,7 +107,7 @@
            "fragment":
            {
                "medium_id": _ID_MEDIUM,
-               "_id_shot": _ID_SHOT
+               "id_shot": _ID_SHOT
            },
            "data":
            [
