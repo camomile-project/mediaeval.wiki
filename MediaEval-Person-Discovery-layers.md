@@ -172,6 +172,34 @@
 }
 ```
 
+
+
+## Unique evidence groundtruth images
+
+#### Layer
+
+```json
+{
+   "_id": _ID_LAYER_UNIQUE_EVIDENCE_GROUNDTRUTH,
+   "name": "Evidence groundtruth",
+   "data_type": "image",
+   "fragment_type": "personName"
+}
+```
+
+#### Annotation
+
+```json
+{
+   "_id": _ID_UNIQUE_EVIDENCE_GROUNDTRUTH,
+   "id_layer": _ID_LAYER_UNIQUE_EVIDENCE_GROUNDTRUTH,
+   "id_medium": ???,
+   "fragment": nicolas_sarkozy,
+   "data" : raw_image
+}
+```
+
+
 ## Aggregated label groundtruth
 
 #### Layer
