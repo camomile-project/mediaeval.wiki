@@ -9,18 +9,18 @@
   "list": 
    [
        {
-           fragment:
+           "fragment":
            {
-               medium_id: _ID_MEDIUM
-               start: "234.12"
-               end: "237.97"
+               "medium_id": _ID_MEDIUM
+               "start": "234.12"
+               "end": "237.97"
            }
-           data:
+           "data":
            {
-               personName: "nicolas_sakozi"
-               source: "audio|image"
+               "personName": "nicolas_sakozi"
+               "source": "audio|image"
            }
-           id_evidence:_ID_EVIDENCE_HYPOTHESIS
+           "id_evidence": _ID_EVIDENCE_HYPOTHESIS
        },
        ...
    ]
@@ -48,8 +48,8 @@
                {
                    "x": 0.1,
                    "y": 0.2,
-                   "height": 0.4,
-                   "width": 0.3
+                   "h": 0.4,
+                   "w": 0.3
                }
            }
        },
