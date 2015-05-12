@@ -23,8 +23,7 @@
    "id_medium": _ID_MEDIUM,
    "fragment": 
    {
-       "videoID": "BFMTV_BFMStory_2012-09-17_175500",
-       "shotNumber": 134,
+       "shot_number": 134,
        "segment": 
        {
            "start": 353.554,
@@ -68,7 +67,7 @@
    "fragment": _ID_SHOT,
    "data" :
    {
-       "personName": "nycola_sarkozi",
+       "person_name": "nycola_sarkozi",
        "source": "audio|image|both",
    },
 }
@@ -102,7 +101,7 @@
    "fragment": _ID_SHOT,
    "data" :
    {
-       "personName": "nycola_sarkozi",
+       "person_name": "nycola_sarkozi",
        "confidence": 1.23
    },
 }
@@ -122,8 +121,8 @@
    "description": {
        "id_evidence": _ID_LAYER_EVIDENCE_HYPOTHESIS,
        "mapping": {
-           "personName1": "correctedPersonName1",
-           "personName2": "correctedPersonName2"
+           "person_name1": "corrected_person_name1",
+           "person_name2": "corrected_person_name2"
        }
    }
 }
@@ -155,14 +154,14 @@
    "fragment": _ID_EVIDENCE_HYPOTHESIS,
    "data" :
    {
-       "isEvidence": "true|false"
-       "personName": "nicolas_sarkozi",
-       "correctedPersonName": "nicolas_sarkozy",
+       "is_evidence": "true|false"
+       "person_name": "nicolas_sarkozi",
+       "corrected_person_name": "nicolas_sarkozy",
        "source": "audio|image|both",
        "display": 
        {
            "time": 355.200,
-           "boundingBox":
+           "bounding_box":
            {
                "x": 0.1,
                "y": 0.2,
@@ -185,7 +184,7 @@
    "_id": _ID_LAYER_UNIQUE_EVIDENCE_GROUNDTRUTH,
    "name": "Evidence groundtruth",
    "data_type": "image",
-   "fragment_type": "personName"
+   "fragment_type": "person_name"
 }
 ```
 
@@ -229,8 +228,8 @@
    "data" :
    [
        {
-           "personName": "nicolas_sarkozy",
-           "type": "face|speakingface"
+           "person_name": "nicolas_sarkozy",
+           "type": "face|speaking_face"
        },
        { ... }
    ]
@@ -264,8 +263,8 @@
    "data" :
    [
        {
-           "personName": "nicolas_sarkozy",
-           "type": "face|speakingface"
+           "person_name": "nicolas_sarkozy",
+           "type": "face|speaking_face"
        },
        { ... }
    ]
