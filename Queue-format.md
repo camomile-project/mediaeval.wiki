@@ -14,12 +14,12 @@
                "medium_id": _ID_MEDIUM,
                "start": "234.12",
                "end": "237.97"
-           }
+           },
            "data":
            {
                "personName": "nicolas_sakozi",
                "source": "audio|image"
-           }
+           },
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS
        },
        ...
