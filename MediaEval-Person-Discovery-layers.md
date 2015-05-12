@@ -40,9 +40,7 @@
 }
 ```
 
-## Hypothesized 
-
-### Evidence
+## Hypothesized evidence
 
 #### Layer
 
@@ -60,7 +58,6 @@
 }
 ```
 
-
 #### Annotation
 
 ```json
@@ -77,11 +74,7 @@
 }
 ```
 
-
-
-
-
-### label
+### Hypothesized label
 
 #### Layer
 
