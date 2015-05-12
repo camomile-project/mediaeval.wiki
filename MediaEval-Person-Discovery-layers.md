@@ -74,7 +74,7 @@
 }
 ```
 
-### Hypothesized label
+## Hypothesized label
 
 #### Layer
 
