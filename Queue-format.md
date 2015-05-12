@@ -11,13 +11,13 @@
        {
            "fragment":
            {
-               "medium_id": _ID_MEDIUM
-               "start": "234.12"
+               "medium_id": _ID_MEDIUM,
+               "start": "234.12",
                "end": "237.97"
            }
            "data":
            {
-               "personName": "nicolas_sakozi"
+               "personName": "nicolas_sakozi",
                "source": "audio|image"
            }
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS
@@ -37,7 +37,7 @@
    [
        {
            "id_evidence": _ID_EVIDENCE_HYPOTHESIS,
-           "isEvidence": "true|false"
+           "isEvidence": "true|false",
            "personName": "nicolas_sarkozi",
            "correctedPersonName": "nicolas_sarkozy",
            "source": "audio|image|both",
