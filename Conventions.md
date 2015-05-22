@@ -1,7 +1,6 @@
 ## Groups
 
   - `organizer`
-  - `robot`
   - `participant`
   - `annotator`
   - `team_{teamID}`
