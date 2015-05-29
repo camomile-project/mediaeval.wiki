@@ -15,11 +15,15 @@
  - Create layers: `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and `_ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING`
  - For each line of the `submission.evidence` and `submission.label` files, create an annotation `_ID_EVIDENCE_HYPOTHESIS` and `_ID_LABEL_HYPOTHESIS` in the good layer
  - Duplicate `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and the corresponding annotations to keep the original submission
- - Add this `_ID_LAYER_EVIDENCE_HYPOTHESIS` to the queue 'submission' (demon_submission)
 
-4. demon_submission:
- - For every new submission, push into the queue `submission` a new element with `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and `_ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING` 
+4. `demon_submission`:
+ - For every new submission, push into the queue `submission` a new element with `_ID_LAYER_EVIDENCE_HYPOTHESIS` 
 
 5. `demon_evidence_annotation`:
+ - for each `_ID_LAYER_EVIDENCE_HYPOTHESIS` in the queue `submission`:
+    * For each annotations in the layer `_ID_LAYER_EVIDENCE_HYPOTHESIS`:
+       + get the fragment and the data
+       + If there is not already annotations corresponding to this fragment and this data in the `OutGoingEvidence`: push in the `InComingEvidence` queue a new annotation to process
+ - Prune the `InComingEvidence` queue with the annotations in the `OutGoingEvidence` queue
 
 6. `demon_label_annotation`:
