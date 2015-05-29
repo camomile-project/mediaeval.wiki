@@ -27,7 +27,7 @@
 }
 ```
 
-### OutComingQueue
+### OutGoingQueue
 
 ```json
 {
@@ -95,7 +95,7 @@
 }
 ```
 
-### OutComingQueue
+### OutGoingQueue
 
 ```json
 {
