@@ -23,7 +23,6 @@
  - for each `_ID_LAYER_EVIDENCE_HYPOTHESIS` in the queue `submission`:
     * For each annotations in the layer `_ID_LAYER_EVIDENCE_HYPOTHESIS`:
        + get the fragment and the data
-       + If there is not already annotations corresponding to this fragment and this data in the `OutGoingEvidence`: push in the `InComingEvidence` queue a new annotation to process
- - Prune the `InComingEvidence` queue with the annotations in the `OutGoingEvidence` queue
+       + If there is no already an annotation corresponding to this fragment/data in the layer `_ID_LAYER_EVIDENCE_GROUNDTRUTH` or in the `InComingEvidence`, push a new annotation to process in the `InComingEvidence` queue.
 
 6. `demon_label_annotation`:
