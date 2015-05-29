@@ -6,8 +6,8 @@
 
 2. Create queues
  - `submission`: list of submissions to process
- - `InComingEvidence`: list of evidences to correct 
- - `OutGoingEvidence`: list of evidences corrected
+ - `InComingEvidence`: list of evidences to correct, fill by the `demon_evidence_annotation` 
+ - `OutGoingEvidence`: list of evidences corrected, fill by the `demon_label_annotation`
  - `InComingLabel`: list of shots to correct
  - `OutGoingLabel`: list of shots corrected
 
@@ -18,5 +18,8 @@
  - Add this `_ID_LAYER_EVIDENCE_HYPOTHESIS` to the queue 'submission' (demon_submission)
 
 4. demon_submission:
- - For every new submission:
-    * push in the queue `submission` 
+ - For every new submission, push into the queue `submission` a new element with `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and `_ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING` 
+
+5. `demon_evidence_annotation`:
+
+6. `demon_label_annotation`:
