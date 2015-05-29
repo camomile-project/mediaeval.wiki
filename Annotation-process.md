@@ -18,4 +18,5 @@
  - Add this _ID_LAYER_EVIDENCE_HYPOTHESIS to the queue 'submission' (demon_submission)
 
 4. demon_submission:
- - 
+ - For every new submission:
+    * push in the queue `submission` 
