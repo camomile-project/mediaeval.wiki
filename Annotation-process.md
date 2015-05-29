@@ -22,7 +22,7 @@
  - Duplicate `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and the corresponding annotations to keep the original submission
 
 4. `demon_submission`:
- - For every new submission, push into the queue `submission` a new element with `_ID_LAYER_EVIDENCE_HYPOTHESIS` 
+ - For every new submission, push into the queue `submission` a new element with `_ID_LAYER_EVIDENCE_HYPOTHESIS`
 
 5. `demon_evidence_annotation`:
  - for each `_ID_LAYER_EVIDENCE_HYPOTHESIS` in the queue `submission`:
@@ -31,3 +31,7 @@
        + If there is no already an annotation corresponding to this fragment/data in the layer `_ID_LAYER_EVIDENCE_GROUNDTRUTH` or in the `InComingEvidence`, push a new annotation to process in the `InComingEvidence` queue.
 
 6. `demon_label_annotation`:
+ - When all annotations of evidences are done for a submission, the demon fill the `InComingLabel` queue:
+    * For each annotations in the layer `_ID_LAYER_LABEL_HYPOTHESIS`:
+        + get the fragment and the data
+        + If there is no already an annotation corresponding to this fragment/data in the layer `_ID_LAYER_LABEL_GROUNDTRUTH` or in the `InComingLabel`, push a new annotation to process in the `InComingLabel` queue.
