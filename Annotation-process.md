@@ -11,6 +11,11 @@
  - `InComingLabel`: list of shots to correct
  - `OutGoingLabel`: list of shots corrected
 
+4. Create layers: 
+ - `_ID_LAYER_EVIDENCE_GROUNDTRUTH`: all evidence groundtruth
+ - `_ID_LAYER_UNIQUE_EVIDENCE_GROUNDTRUTH`: best image for a person
+ - `_ID_LAYER_LABEL_GROUNDTRUTH`
+
 3. For each submission: 
  - Create layers: `_ID_LAYER_EVIDENCE_HYPOTHESIS`, `_ID_LAYER_LABEL_HYPOTHESIS` and `_ID_LAYER_EVIDENCE_HYPOTHESIS_MAPPING`
  - For each line of the `submission.evidence` and `submission.label` files, create an annotation `_ID_EVIDENCE_HYPOTHESIS` and `_ID_LABEL_HYPOTHESIS` in the good layer
