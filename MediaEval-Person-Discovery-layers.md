@@ -196,7 +196,14 @@
    "id_layer": _ID_LAYER_UNIQUE_EVIDENCE_GROUNDTRUTH,
    "id_medium": ???,
    "fragment": nicolas_sarkozy,
-   "data" : raw_image
+   "data" : {
+       "png": 100x100_PNG_BASE64,
+       "gif": 100x100_GIF_BASE64,
+       "PNG": {
+           "number": N,
+           "png": [N*100]x100_PNG_BASE64,
+       }
+   }
 }
 ```
 
