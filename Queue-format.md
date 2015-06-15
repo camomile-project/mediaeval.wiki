@@ -9,8 +9,8 @@
     "source": "audio|image",
     "id_medium": ID_MEDIUM,
     "id_shot": ID_SHOT,
-    "start": "234.12",
-    "end": "237.97",
+    "start": 234.12,
+    "end": 237.97
 }
 ```
 
@@ -29,7 +29,7 @@
     },
     "output": {
         "is_evidence": true|false,
-	"person_name": "nicolas_sarkozy",
+        "person_name": "nicolas_sarkozy",
         "time": 235.24,
         "bounding_box": {
             "x": 0.1,
@@ -49,7 +49,7 @@
 
 ## label
 
-### InComingQueue
+### mediaeval.label.in
 
 ```json
 {
@@ -83,7 +83,7 @@
 }
 ```
 
-### OutGoingQueue
+### mediaeval.label.out
 
 ```json
 {
