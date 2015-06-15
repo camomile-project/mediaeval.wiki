@@ -53,33 +53,23 @@
 
 ```json
 {
-  "_id": _ID_LAYER_INCOMINGQUEUE_LABEL,
-  "name": "inLabel",
-  "list": 
-   [
-       {
-           "fragment":
-           {
-               "id_medium": _ID_MEDIUM,
-               "start": "234.12",
-               "end": "237.97",
-               "id_shot": _ID_SHOT
-           },
-           "data":
-           [
-               {
-                   "person_name": "nicolas_sarkozy",
-                   "image": rawImage   
-               },
-               {
-                   "person_name": "francois_holande",
-                   "image": rawImage   
-               },
-               ...
-           ]
-       },
-       ...
-   ]
+    "id_submission": LABEL_SUBMISSION_LAYER,
+    "source": "audio|image",
+    "id_medium": ID_MEDIUM,
+    "id_shot": ID_SHOT,
+    "start": 234.12,
+    "end": 237.97
+    "hypothesis": [
+        "nicolas_sarkozi", "barack_obama"
+    ],
+    "others": [
+        "francois_hollande",
+        "segolene_royal",
+        "bernard_hinault"
+    ],
+    "annotated_by": [
+        "poignant", "barras"
+    ],
 }
 ```
 
@@ -87,24 +77,34 @@
 
 ```json
 {
-  "_id": _ID_LAYER_OUTCOMINGQUEUE_LABEL,
-  "name": "outLabel",
-  "list": 
-   [
-       {
-           "fragment":
-           {
-               "medium_id": _ID_MEDIUM,
-               "id_shot": _ID_SHOT
-           },
-           "data":
-           [
-                "nicolas_sarkozy": "face|speakingFace",
-                "francois_holande": "face|speakingFace",
-                ...
-           ]
-       },
-       ...
-   ]
+    "input": {
+        "id_submission": LABEL_SUBMISSION_LAYER,
+        "source": "audio|image",
+        "id_medium": ID_MEDIUM,
+        "id_shot": ID_SHOT,
+        "start": 234.12,
+        "end": 237.97
+        "hypothesis": [
+            "nicolas_sarkozi", "barack_obama"
+        ],
+        "others": [
+            "francois_hollande",
+            "segolene_royal",
+            "bernard_hinault"
+        ],
+        "annotated_by": [
+            "poignant", "barras"
+        ],  
+    },
+    "output": {
+        "nicolas_sarkozy": "talking_face",
+        "barack_obama": "not_sure",
+        "segolene_royal": "talking_face"
+    },
+    "log": {
+        "user": "bredin",
+        "date": serverDate,
+        "duration": durationInMilliseconds
+    }
 }
 ```
