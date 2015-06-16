@@ -53,8 +53,6 @@
 
 ```json
 {
-    "id_submission": LABEL_SUBMISSION_LAYER,
-    "source": "audio|image",
     "id_medium": ID_MEDIUM,
     "id_shot": ID_SHOT,
     "start": 234.12,
@@ -78,7 +76,6 @@
 ```json
 {
     "input": {
-        "id_submission": LABEL_SUBMISSION_LAYER,
         "id_medium": ID_MEDIUM,
         "id_shot": ID_SHOT,
         "start": 234.12,
