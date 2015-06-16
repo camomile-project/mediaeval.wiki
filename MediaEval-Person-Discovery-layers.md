@@ -236,7 +236,7 @@
    [
        {
            "person_name": "nicolas_sarkozy",
-           "type": "face|speaking_face"
+           "type": "face|speaking_face",
            "annotator": ['poignant', 'barras']
        },
        { ... }
