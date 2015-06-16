@@ -79,13 +79,13 @@
 {
     "input": {
         "id_submission": LABEL_SUBMISSION_LAYER,
-        "source": "audio|image",
         "id_medium": ID_MEDIUM,
         "id_shot": ID_SHOT,
         "start": 234.12,
         "end": 237.97
         "hypothesis": [
-            "nicolas_sarkozi", "barack_obama"
+            "nicolas_sarkozy", 
+            "barack_obama"
         ],
         "others": [
             "francois_hollande",
@@ -93,7 +93,8 @@
             "bernard_hinault"
         ],
         "annotated_by": [
-            "poignant", "barras"
+            "poignant", 
+            "barras"
         ],  
     },
     "output": {
